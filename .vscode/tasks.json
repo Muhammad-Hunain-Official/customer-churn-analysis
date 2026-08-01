@@ -1,0 +1,11 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"type": "Live Preview",
+			"workspacePath": "e:\\PYTHON\\Data Analysis Project",
+			"problemMatcher": [],
+			"label": "Live Preview: Run Server"
+		}
+	]
+}
